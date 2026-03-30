@@ -1,0 +1,10 @@
+from node:lts-alpine
+
+workdir /app
+
+COPY package.json .
+
+run npm install
+COPY . .
+
+cmd ["npm", "run", "start"]
